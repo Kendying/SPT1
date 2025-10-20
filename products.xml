@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE shop [
+  <!ELEMENT shop (info, categories)>
+  <!ELEMENT info (name, owner, currency)>
+  <!ELEMENT name (#PCDATA)>
+  <!ELEMENT owner (#PCDATA)>
+  <!ELEMENT currency (#PCDATA)>
+
+  <!ELEMENT categories (category+)>
+  <!ELEMENT category (catName, products)>
+  <!ELEMENT catName (#PCDATA)>
+  <!ELEMENT products (product+)>
+
+  <!ELEMENT product (id, title, description, image, tagPrice)>
+  <!ELEMENT id (#PCDATA)>
+  <!ELEMENT title (#PCDATA)>
+  <!ELEMENT description (#PCDATA)>
+  <!ELEMENT image (#PCDATA)>
+  <!ELEMENT tagPrice (#PCDATA)>
+]>
+<shop>
+  <info>
+    <name>Quincy's Digital Store</name>
+    <owner>Quincy Clever Pernites</owner>
+    <currency>PHP</currency>
+  </info>
+  <categories>
+    <category>
+      <catName>Services</catName>
+      <products>
+        <product>
+          <id>SVC001</id>
+          <title>Web Development (Landing Page)</title>
+          <description>One-page responsive landing page.</description>
+          <image>images/webdev.jpg</image>
+          <tagPrice>2500</tagPrice>
+        </product>
+        <product>
+          <id>SVC002</id>
+          <title>Vulnerability Scan</title>
+          <description>Automated vulnerability scanning report.</description>
+          <image>images/vul.jpg</image>
+          <tagPrice>1500</tagPrice>
+        </product>
+      </products>
+    </category>
+    <category>
+      <catName>Digital Goods</catName>
+      <products>
+        <product>
+          <id>DG001</id>
+          <title>UI Template Pack</title>
+          <description>Set of 10 UI templates (HTML/CSS).</description>
+          <image>images/ui.jpg</image>
+          <tagPrice>499</tagPrice>
+        </product>
+      </products>
+    </category>
+    <category>
+      <catName>Hardware</catName>
+      <products>
+        <product>
+          <id>HW001</id>
+          <title>Mechanical Keyboard (Custom)</title>
+          <description>Hot-swappable mechanical keyboard kit.</description>
+          <image>images/mechkey.jpg</image>
+          <tagPrice>3200</tagPrice>
+        </product>
+      </products>
+    </category>
+  </categories>
+</shop>
